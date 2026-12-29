@@ -25,6 +25,8 @@ menus, golpes, éteres, itens, inimigos, e-mails, o **Glossário** inteiro e as 
 | Tela de título | Cena da história |
 | ![Diálogo no mapa](imagens/fotos/03.jpg) | ![Menu de campo](imagens/fotos/04.jpg) |
 | Diálogo no mapa | Menu de campo |
+| ![Escolha numa conversa](imagens/fotos/11.jpg) | ![Tutorial da batalha](imagens/fotos/12.jpg) |
+| Escolha numa conversa | Tutorial da batalha |
 
 ## 📥 Download
 
