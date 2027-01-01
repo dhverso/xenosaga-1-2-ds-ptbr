@@ -12,7 +12,7 @@ Tradução de fã do **Xenosaga I & II** (Nintendo DS), o remake dos Episódios 
 completa para o português do Brasil, feita a partir do japonês**, com os dois episódios inteiros: história, diálogos,
 menus, golpes, éteres, itens, inimigos, e-mails, o **Glossário** inteiro e as imagens com texto.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Bandai Namco ou a Monolith Soft
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Bandai Namco ou a Monolith Soft
 (veja o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido, os dois episódios. Se achar algum problema, abra uma [issue](../../issues).
@@ -127,7 +127,7 @@ achar uma frase estranha, abra uma [issue](../../issues), porque toda sugestão 
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Bandai Namco, a Monolith Soft ou qualquer outra empresa envolvida no jogo. O
   projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Xenosaga I & II* e todos os nomes, marcas e personagens pertencem aos seus donos
